@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0-dev.0",
-  "branch": "dev",
-  "sourceHash": "d43116cd0600648f3f312a6d2b3bfd8ceab48a5a1b523e70c27224cdd60c3e20",
+  "version": "1.0.0-uat.0",
+  "branch": "task/contextDev-22",
+  "sourceHash": "de558049f109c3adff0ee3f02ad5cb3e9419a70bc903906d5def0d61ec300732",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

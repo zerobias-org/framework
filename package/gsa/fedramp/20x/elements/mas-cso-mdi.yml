@@ -6,6 +6,8 @@ externalId: MAS-CSO-MDI
 parent: frr-mas
 aliases:
   - MAS-CSO-MDI
+tags:
+  - fedramp-stakeholder.provider
 links:
   relates_to:
     - gsa.fedramp.20x.framework/mas-cso-iir

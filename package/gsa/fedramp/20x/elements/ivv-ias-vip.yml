@@ -6,6 +6,8 @@ externalId: IVV-IAS-VIP
 parent: frr-ivv
 aliases:
   - IVV-IAS-VIP
+tags:
+  - fedramp-stakeholder.assessor
 links:
   relates_to:
     - gsa.fedramp.20x.framework/ivv-cso-icp

@@ -6,6 +6,8 @@ externalId: FRC-CLA-RFR
 parent: frr-frc
 aliases:
   - FRC-CLA-RFR
+tags:
+  - fedramp-stakeholder.provider
 links:
   relates_to:
     - gsa.fedramp.20x.framework/cds-cso-avr

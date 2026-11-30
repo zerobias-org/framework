@@ -6,6 +6,8 @@ externalId: MAS-CSO-FLO
 parent: frr-mas
 aliases:
   - MAS-CSO-FLO
+tags:
+  - fedramp-stakeholder.provider
 links:
   demonstrates:
     - nist.80053.rev5.framework/ac-4

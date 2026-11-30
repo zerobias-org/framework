@@ -6,6 +6,8 @@ externalId: SCN-CSO-MAR
 parent: frr-scn
 aliases:
   - SCN-CSO-MAR
+tags:
+  - fedramp-stakeholder.provider
 links:
   relates_to:
     - gsa.fedramp.20x.framework/scn-cso-eva

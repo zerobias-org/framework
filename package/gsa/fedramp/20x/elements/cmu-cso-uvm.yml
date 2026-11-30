@@ -6,6 +6,8 @@ externalId: CMU-CSO-UVM
 parent: frr-cmu
 aliases:
   - CMU-CSO-UVM
+tags:
+  - fedramp-stakeholder.provider
 links:
   demonstrates:
     - nist.80053.rev5.framework/ac-18

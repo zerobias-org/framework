@@ -6,6 +6,8 @@ externalId: IEC-CSO-DPR
 parent: frr-iec
 aliases:
   - IEC-CSO-DPR
+tags:
+  - fedramp-stakeholder.provider
 links:
   relates_to:
     - gsa.fedramp.20x.framework/iec-cso-efi

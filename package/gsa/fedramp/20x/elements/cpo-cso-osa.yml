@@ -6,6 +6,8 @@ externalId: CPO-CSO-OSA
 parent: frr-cpo
 aliases:
   - CPO-CSO-OSA
+tags:
+  - fedramp-stakeholder.provider
 links:
   demonstrates:
     - nist.80053.rev5.framework/ca-2

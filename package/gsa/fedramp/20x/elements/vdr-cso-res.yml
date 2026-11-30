@@ -6,6 +6,8 @@ externalId: VDR-CSO-RES
 parent: frr-vdr
 aliases:
   - VDR-CSO-RES
+tags:
+  - fedramp-stakeholder.provider
 links:
   demonstrates:
     - nist.80053.rev5.framework/au-5_2
