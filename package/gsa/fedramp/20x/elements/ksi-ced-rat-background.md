@@ -2,6 +2,18 @@ The effectiveness of relevant cybersecurity education and training is persistent
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 at-2, at-2.2, at-2.3, at-3, at-3.5, at-4, cm-11, cp-3, cp-3.1, ir-2, ir-2.1, ir-2.2, ir-2.3, ir-9.2, ir-9.4, pl-4, pl-4.1, ps-6, sr-11.1

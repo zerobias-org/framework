@@ -1,6 +1,6 @@
 FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers with FedRAMP Certifications of any type.
 
@@ -20,6 +20,10 @@ FedRAMP states this requirement separately for each class; see the class section
 - name: Provider's Trust Center or USDA Connect
 - optional: true
 
+### Artifacts
+
+- An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
 ### Schema
 
 ```json
@@ -29,9 +33,21 @@ FedRAMP states this requirement separately for each class; see the class section
 }
 ```
 
+## Class A
+
+**SHOULD:** Providers SHOULD responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+
+### Following information
+
+- Observed incident activity
+- Indicators of compromise
+- Related Common Vulnerabilities and Exposures (CVE) identifier (if applicable)
+- Root cause
+- Response and recovery activities
+
 ## Class B
 
-**MUST:** Providers with Class B Certifications MUST responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+**MUST:** Providers MUST responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
 
 ### Following information
 
@@ -40,14 +56,10 @@ FedRAMP states this requirement separately for each class; see the class section
 - Related Common Vulnerabilities and Exposures (CVE) identifier, if applicable
 - Root cause
 - Response and recovery activities
-
-### Artifacts
-
-- An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
 
 ## Class C
 
-**MUST:** Providers with Class C Certifications MUST responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+**MUST:** Providers MUST responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
 
 ### Following information
 
@@ -56,10 +68,6 @@ FedRAMP states this requirement separately for each class; see the class section
 - Related Common Vulnerabilities and Exposures (CVE) identifier, if applicable
 - Root cause
 - Response and recovery activities
-
-### Artifacts
-
-- An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
 
 ## SP 800-53 Rev 5 controls
 

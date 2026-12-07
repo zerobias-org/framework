@@ -1,6 +1,6 @@
 **MUST:** Providers MUST treat problems or failures with their vulnerability detection and response processes as vulnerabilities.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to all providers with FedRAMP Certifications of any type.
 

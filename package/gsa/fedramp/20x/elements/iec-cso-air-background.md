@@ -1,10 +1,14 @@
 **SHOULD:** Providers SHOULD use automation to minimize human intervention in the process of reporting FedRAMP Reportable Incidents to all affected parties.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers with FedRAMP Certifications of any type.
 
 **Warning:** Modern cloud services should not be reporting incidents by hand-crafting emails!
+
+## Class A
+
+
 
 ## Defined terms
 

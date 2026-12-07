@@ -6,9 +6,9 @@ externalId: FRC-APP-MLF
 parent: frr-frc
 aliases:
   - FRC-APP-MLF
-tags:
-  - fedramp-stakeholder.provider
 links:
   relates_to:
     - gsa.fedramp.20x.framework/mkt-cso-mlr
     - gsa.fedramp.20x.framework/mkt-cso-pml
+    - gsa.fedramp.20x.framework/mkt-iip-agu
+    - gsa.fedramp.20x.framework/mkt-iip-dcp

@@ -2,6 +2,18 @@ The configuration of machine-based information resources is managed using automa
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-2.4, ac-6.8, cm-2, cm-2.2, cm-2.3, cm-6, cm-7.1, pl-10, pl-9, sa-5, sc-45, sc-45.1, sc-7.18, si-5, sr-10

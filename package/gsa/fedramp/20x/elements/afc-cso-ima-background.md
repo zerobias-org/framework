@@ -1,6 +1,6 @@
 **SHOULD:** Providers SHOULD complete the required actions in Important designated messages sent by FedRAMP within the timeframe specified in the message.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers with any type of FedRAMP Certification.
 

@@ -1,8 +1,12 @@
 **SHOULD:** Providers SHOULD use automated services to improve and streamline vulnerability detection and response.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to all providers with FedRAMP Certifications of any type.
+
+## Class A
+
+
 
 ## SP 800-53 Rev 5 controls
 

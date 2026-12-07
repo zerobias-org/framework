@@ -1,14 +1,18 @@
-FedRAMP states this requirement separately for each class; see the class sections below.
+Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that would likely negatively affect the confidentiality, integrity, or availability of federal customer data.
 
-**Applies to:** Class B, Class C
+**Applies to:** Class A, Class B, Class C
+
+## Class A
+
+**MAY:** undefined
 
 ## Class B
 
-**Optional:** Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that would likely negatively affect the confidentiality, integrity, or availability of federal customer data.
+**MAY:** undefined
 
 ## Class C
 
-Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that would likely negatively affect the confidentiality, integrity, or availability of federal customer data.
+**MUST:** undefined
 
 ## SP 800-53 Rev 5 controls
 

@@ -1,8 +1,8 @@
-**MUST:** Providers seeking a FedRAMP Class A Certification MUST supply the following materials from their alternative security framework assessment to all necessary parties:
+**MUST:** Providers MUST supply the following materials from their alternative security framework assessment to all necessary parties:
 
 **Applies to:** Class A (Providers)
 
-**Audience:** FedRAMP Class A Certification Rules. These are specific rules that apply to providers seeking FedRAMP Class A Certifications.
+**Audience:** 20x Class A-Specific Provider Responsibilities. These are specific rules that apply to providers seeking FedRAMP Class A Certifications.
 
 ### Following information
 

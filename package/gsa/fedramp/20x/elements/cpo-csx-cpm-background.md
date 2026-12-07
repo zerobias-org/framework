@@ -11,19 +11,19 @@ FedRAMP states this requirement separately for each class; see the class section
 
 ## Class A
 
-**SHOULD:** Providers with 20x Class A Certifications SHOULD persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every 3 months.
+**SHOULD:** Providers SHOULD persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every 3 months.
 
 **Timeframe:** 3 months
 
 ## Class B
 
-**MUST:** Providers with 20x Class B Certifications MUST persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every month.
+**MUST:** Providers MUST persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every month.
 
 **Timeframe:** 1 months
 
 ## Class C
 
-**MUST:** Providers with 20x Class C Certifications MUST persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every 2 weeks.
+**MUST:** Providers MUST persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every 2 weeks.
 
 **Timeframe:** 2 weeks
 

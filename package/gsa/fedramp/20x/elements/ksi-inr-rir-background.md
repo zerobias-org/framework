@@ -2,6 +2,18 @@ The effectiveness of documented incident response procedures is persistently rev
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ir-4, ir-4.1, ir-4.11, ir-6, ir-6.1, ir-6.3, ir-7, ir-7.1, ir-8, ir-8.1, ir-9.3, si-4.5

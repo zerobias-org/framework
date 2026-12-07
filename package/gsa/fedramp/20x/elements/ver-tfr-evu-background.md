@@ -4,17 +4,15 @@ FedRAMP states this requirement separately for each class; see the class section
 
 **Audience:** Timeframes. These rules apply to timeframes for vulnerability detection and response.
 
+**Timeframe:**  days
+
 ## Class B
 
-**SHOULD:** Providers with Class B Certifications SHOULD evaluate ALL vulnerabilities as required by VER-EVA (Evaluation) within 7 days of detection.
-
-**Timeframe:** 7 days
+Providers SHOULD evaluate ALL vulnerabilities as required by VER-EVA (Evaluation) within 7 days of detection.
 
 ## Class C
 
-**SHOULD:** Providers with Class C Certifications SHOULD evaluate ALL vulnerabilities as required by VER-EVA (Evaluation) within 5 days of detection.
-
-**Timeframe:** 5 days
+Providers SHOULD evaluate ALL vulnerabilities as required by VER-EVA (Evaluation) within 5 days of detection.
 
 ## Defined terms
 

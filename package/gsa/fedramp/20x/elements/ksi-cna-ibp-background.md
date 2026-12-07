@@ -2,6 +2,18 @@ The use and configuration of third-party machine-based information resources is 
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-17.3, cm-2, pl-10, sc-7.18

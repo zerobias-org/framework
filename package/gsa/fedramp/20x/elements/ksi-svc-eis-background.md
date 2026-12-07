@@ -2,6 +2,18 @@ Information resources are persistently evaluated for opportunities to improve se
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ca-7.4, cm-12.1, cm-5.5, cm-7.1, ir-9.4, pl-8, ra-3, sc-39, sc-7, si-2.2, si-4, sr-10

@@ -1,6 +1,6 @@
 **MUST:** FedRAMP MUST send messages to cloud service providers using an official @fedramp.gov or @gsa.gov email address with properly configured Sender Policy Framework (SPF), DomainKeys Identified Mail (DKIM), and Domain-based Message Authentication Reporting and Conformance (DMARC) email authentication.
 
-**Applies to:** Class B, Class C (FedRAMP)
+**Applies to:** Class A, Class B, Class C (FedRAMP)
 
 **Audience:** FedRAMP Responsibilities. These rules apply to FedRAMP when communicating with cloud service providers.
 

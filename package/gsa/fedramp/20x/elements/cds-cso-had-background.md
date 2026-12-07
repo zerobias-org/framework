@@ -1,16 +1,29 @@
-**MUST:** Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be available for the duration of FedRAMP Certification.
+FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers for FedRAMP Certifications of any type.
 
 ### Notes
 
+- This basically means just providing historical snapshots when available, but instead of every single change you can just show historical data from the last Ongoing Certification Report. It's useful for FedRAMP or customers to sometimes go back and look at what things looked like last year to compare to now and understand trends over time.
 - Historical snapshots do not need to be reconstructed for periods before the provider's first Ongoing Certification Report, but should be maintained for all subsequent Ongoing Certification Reports.
 
 ### Artifacts
 
 - Explanation of how to access this information.
+
+## Class A
+
+**MAY:** Providers MAY supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MAY be available for the duration of FedRAMP Certification.
+
+## Class B
+
+**MUST:** Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be available for the duration of FedRAMP Certification.
+
+## Class C
+
+**MUST:** Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be available for the duration of FedRAMP Certification.
 
 ## Defined terms
 

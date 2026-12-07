@@ -2,6 +2,18 @@ The effectiveness of protection against denial of service attacks and other unwa
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ir-4.2, sc-5, sc-7.18, si-8, si-8.2

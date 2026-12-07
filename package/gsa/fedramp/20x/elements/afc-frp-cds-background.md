@@ -1,6 +1,6 @@
 **MUST:** FedRAMP MUST convey the criticality of the message in the subject line, IF the message requires an elevated reaction, using one of the following designators:
 
-**Applies to:** Class B, Class C (FedRAMP)
+**Applies to:** Class A, Class B, Class C (FedRAMP)
 
 **Audience:** FedRAMP Responsibilities. These rules apply to FedRAMP when communicating with cloud service providers.
 

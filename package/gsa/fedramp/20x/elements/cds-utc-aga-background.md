@@ -1,6 +1,6 @@
 **SHOULD:** Providers SHOULD supply access to the FedRAMP Certification Package with agencies upon request.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** Using a Trust Center. These rules apply to providers that are using a FedRAMP-compatible trust center instead of USDA Connect; they DO NOT apply to providers using USDA Connect.
 

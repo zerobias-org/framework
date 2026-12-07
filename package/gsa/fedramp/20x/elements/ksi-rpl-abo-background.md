@@ -2,6 +2,18 @@ The alignment of machine-based information resource backups with defined recover
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 cm-2.3, cp-6, cp-9, cp-10, cp-10.2

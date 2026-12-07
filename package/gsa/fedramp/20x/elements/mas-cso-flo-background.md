@@ -12,7 +12,6 @@
 
 - A machine readable output containing all required data of the permitted connections between components of the cloud service offering that are likely to handle federal customer data or likely to impact the confidentiality, integrity, or availability of federal customer data handled by the cloud service offering.
 - A human readable explanation of how the machine readable output is derived.
-- The code for the automated process used to generate the machine readable output.
 
 ## SP 800-53 Rev 5 controls
 

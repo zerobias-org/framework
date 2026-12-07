@@ -1,6 +1,6 @@
 **MUST:** FedRAMP MUST clearly specify the expected timeframe for completing required actions in the body of messages that require an elevated reaction; timeframes for actions will vary depending on the situation but the default timeframes to provide an estimated resolution time for Emergency and Emergency Test designated messages will be as follows:
 
-**Applies to:** Class B, Class C (FedRAMP)
+**Applies to:** Class A, Class B, Class C (FedRAMP)
 
 **Audience:** FedRAMP Responsibilities. These rules apply to FedRAMP when communicating with cloud service providers.
 

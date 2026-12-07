@@ -1,14 +1,18 @@
-FedRAMP states this requirement separately for each class; see the class sections below.
+The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
 
-**Applies to:** Class B, Class C
+**Applies to:** Class A, Class B, Class C
+
+## Class A
+
+**MAY:** undefined
 
 ## Class B
 
-**Optional:** The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
+**MAY:** undefined
 
 ## Class C
 
-The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
+**MUST:** undefined
 
 ## SP 800-53 Rev 5 controls
 

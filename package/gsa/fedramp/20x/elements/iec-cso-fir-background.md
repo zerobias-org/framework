@@ -1,6 +1,6 @@
 FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers with FedRAMP Certifications of any type.
 
@@ -20,6 +20,10 @@ FedRAMP states this requirement separately for each class; see the class section
 - name: Provider's Trust Center or USDA Connect
 - optional: true
 
+### Artifacts
+
+- An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
 ### Schema
 
 ```json
@@ -29,21 +33,17 @@ FedRAMP states this requirement separately for each class; see the class section
 }
 ```
 
+## Class A
+
+Providers MUST responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
+
 ## Class B
 
-**MUST:** Providers with Class B Certifications MUST responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
-
-### Artifacts
-
-- An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+Providers MUST responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
 
 ## Class C
 
-**MUST:** Providers with Class C Certifications MUST responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
-
-### Artifacts
-
-- An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+Providers MUST responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
 
 ## SP 800-53 Rev 5 controls
 

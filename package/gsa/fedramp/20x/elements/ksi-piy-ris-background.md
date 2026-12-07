@@ -2,6 +2,18 @@ The effectiveness of the provider's investments in achieving security goals is p
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-5, ca-2, ca-2.2, cp-2.1, cp-4.1, ir-3.2, ir-4.11, pm-3, sa-2, sa-3, sr-2.1

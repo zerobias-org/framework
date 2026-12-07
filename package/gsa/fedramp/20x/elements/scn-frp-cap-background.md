@@ -6,7 +6,7 @@
 
 ### Notes
 
-- The circumstances and conditions of such a Corrective Action Plan will vary and be documented in the Correcive Action Plan.
+- The circumstances and conditions of such a Corrective Action Plan will vary and be documented in the Corrective Action Plan.
 
 ## Defined terms
 

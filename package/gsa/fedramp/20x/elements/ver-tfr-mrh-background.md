@@ -4,6 +4,10 @@ FedRAMP states this requirement separately for each class; see the class section
 
 **Audience:** Timeframes. These rules apply to timeframes for vulnerability detection and response.
 
+### Artifacts
+
+- URL and access instructions for historical vulnerability detection and response activity in machine readable format or an explanation of why machine readable content is not being provided
+
 ### Schema
 
 ```json
@@ -15,25 +19,15 @@ FedRAMP states this requirement separately for each class; see the class section
 
 ## Class B
 
-**SHOULD:** Providers with Class B Certifications SHOULD make all recent historical vulnerability detection and response activity available in JSON format for automated retrieval by all necessary parties (e.g. using an API service or similar); this information SHOULD be updated persistently, at least once every month.
+Providers SHOULD make all recent historical vulnerability detection and response activity available in JSON format for automated retrieval by all necessary parties (e.g. using an API service or similar); this information SHOULD be updated persistently, at least once every month.
 
 **Timeframe:** 1 months
 
-### Artifacts
-
-- URL and access instructions for historical vulnerability detection and response activity in machine readable format
-- or an explanation of why machine readable content is not being provided
-
 ## Class C
 
-**SHOULD:** Providers with Class C Certifications SHOULD make all recent historical vulnerability detection and response activity available in JSON format for automated retrieval by all necessary parties (e.g. using an API service or similar); this information SHOULD be updated persistently, at least once every 14 days.
+Providers SHOULD make all recent historical vulnerability detection and response activity available in JSON format for automated retrieval by all necessary parties (e.g. using an API service or similar); this information SHOULD be updated persistently, at least once every 14 days.
 
 **Timeframe:** 14 days
-
-### Artifacts
-
-- URL and access instructions for historical vulnerability detection and response activity in machine readable format
-- or an explanation of why machine readable content is not being provided
 
 ## Defined terms
 

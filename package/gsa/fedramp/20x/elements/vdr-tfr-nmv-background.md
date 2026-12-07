@@ -1,10 +1,22 @@
-**MUST:** Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months.
+FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** Timeframes. These rules apply to timeframes for vulnerability detection and response.
 
 **Timeframe:** 3 months
+
+## Class A
+
+
+
+## Class B
+
+**MUST:** Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months.
+
+## Class C
+
+**MUST:** Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months.
 
 ## Defined terms
 

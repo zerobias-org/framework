@@ -1,18 +1,24 @@
 FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** Timeframes. These rules apply to timeframes for vulnerability detection and response.
 
+## Class A
+
+Providers SHOULD persistently perform vulnerability detection on all information resources that are likely to drift, at least once every 3 months.
+
+**Timeframe:** 3 months
+
 ## Class B
 
-**SHOULD:** Providers with Class B Certifications SHOULD persistently perform vulnerability detection on all information resources that are likely to drift, at least once every month.
+Providers SHOULD persistently perform vulnerability detection on all information resources that are likely to drift, at least once every month.
 
 **Timeframe:** 1 months
 
 ## Class C
 
-**SHOULD:** Providers with Class C Certifications SHOULD persistently perform vulnerability detection on all information resources that are likely to drift, at least once every 14 days.
+Providers SHOULD persistently perform vulnerability detection on all information resources that are likely to drift, at least once every 14 days.
 
 **Timeframe:** 14 days
 

@@ -2,6 +2,18 @@ Past incidents are persistently reviewed for patterns or vulnerabilities that we
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ir-3, ir-4, ir-4.1, ir-4.11, ir-4.4, ir-5, ir-5.1, ir-8, ra-5.8

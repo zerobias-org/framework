@@ -2,6 +2,18 @@ Authoritative sources are used to automatically generate real-time inventories o
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 cm-12, cm-12.1, cm-2.2, cm-7.5, cm-8, cm-8.1, cm-8.2, cm-8.4, cp-2.8

@@ -2,6 +2,122 @@ id: 56ea5c6d-7352-41da-aeb5-374592e794e7
 name: Class A
 description: 'FedRAMP 20x Class A Certification: mature providers entering the federal market.'
 elements:
+  afc-frp-vre:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-cds:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-ufs:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-pnt:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-rqa:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-ert:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-cor:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-frp-rpm:
+    mandatory: false
+    parameters: []
+    requirements: []
+  afc-cso-inb:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-cso-noc:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-cso-tfg:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-cso-rcv:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-cso-cra:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-cso-emr:
+    mandatory: true
+    parameters: []
+    requirements: []
+  afc-cso-ima:
+    mandatory: false
+    parameters: []
+    requirements: []
+  afc-cso-ack:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-cso-pub:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-cso-svc:
+    mandatory: true
+    parameters: []
+    requirements: []
+  cds-cso-fid:
+    mandatory: true
+    parameters: []
+    requirements: []
+  cds-cso-frc:
+    mandatory: true
+    parameters: []
+    requirements: []
+  cds-cso-avr:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-cso-utc:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-cso-cbf:
+    mandatory: true
+    parameters: []
+    requirements: []
+  cds-cso-ris:
+    mandatory: true
+    parameters: []
+    requirements: []
+  cds-cso-irp:
+    mandatory: true
+    parameters: []
+    requirements: []
+  cds-cso-had:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-cso-psm:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-cso-rps:
+    mandatory: false
+    parameters: []
+    requirements: []
+  cds-utc-aga:
+    mandatory: false
+    parameters: []
+    requirements: []
   cpo-csx-cpm:
     mandatory: false
     parameters: []
@@ -34,20 +150,8 @@ elements:
     mandatory: true
     parameters: []
     requirements: []
-  frc-cla-mfr:
+  frc-cla-ksi:
     mandatory: true
-    parameters: []
-    requirements: []
-  frc-cla-rfr:
-    mandatory: false
-    parameters: []
-    requirements: []
-  frc-cla-ofr:
-    mandatory: false
-    parameters: []
-    requirements: []
-  frc-cla-ivv:
-    mandatory: false
     parameters: []
     requirements: []
   frc-app-mlf:
@@ -74,6 +178,62 @@ elements:
     mandatory: false
     parameters: []
     requirements: []
+  frc-ccl-ucc:
+    mandatory: true
+    parameters: []
+    requirements: []
+  frc-ccl-dcc:
+    mandatory: false
+    parameters: []
+    requirements: []
+  frc-ccl-dnp:
+    mandatory: false
+    parameters: []
+    requirements: []
+  frc-csx-vvk:
+    mandatory: false
+    parameters: []
+    requirements: []
+  frc-csx-vvr:
+    mandatory: false
+    parameters: []
+    requirements: []
+  frc-csx-mas:
+    mandatory: false
+    parameters: []
+    requirements: []
+  iec-frp-orv:
+    mandatory: true
+    parameters: []
+    requirements: []
+  iec-cso-efr:
+    mandatory: true
+    parameters: []
+    requirements: []
+  iec-cso-dpr:
+    mandatory: true
+    parameters: []
+    requirements: []
+  iec-cso-iir:
+    mandatory: false
+    parameters: []
+    requirements: []
+  iec-cso-oir:
+    mandatory: false
+    parameters: []
+    requirements: []
+  iec-cso-fir:
+    mandatory: false
+    parameters: []
+    requirements: []
+  iec-cso-efi:
+    mandatory: false
+    parameters: []
+    requirements: []
+  iec-cso-air:
+    mandatory: false
+    parameters: []
+    requirements: []
   mkt-frp-sof:
     mandatory: true
     parameters: []
@@ -84,6 +244,102 @@ elements:
     requirements: []
   mkt-cso-pml:
     mandatory: true
+    parameters: []
+    requirements: []
+  mkt-iip-agu:
+    mandatory: true
+    parameters: []
+    requirements: []
+  mkt-iip-dcp:
+    mandatory: true
+    parameters: []
+    requirements: []
+  mkt-iip-dla:
+    mandatory: true
+    parameters: []
+    requirements: []
+  sdr-cso-frr:
+    mandatory: false
+    parameters: []
+    requirements: []
+  sdr-cso-mtd:
+    mandatory: true
+    parameters: []
+    requirements: []
+  sdr-csx-ksi:
+    mandatory: true
+    parameters: []
+    requirements: []
+  sdr-csx-kmt:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-cso-det:
+    mandatory: true
+    parameters: []
+    requirements: []
+  vdr-cso-res:
+    mandatory: true
+    parameters: []
+    requirements: []
+  vdr-cso-fav:
+    mandatory: true
+    parameters: []
+    requirements: []
+  vdr-cso-dfr:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-cso-adt:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-cso-dac:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-cso-msp:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-cso-ake:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-cso-sir:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-nmv:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-pdd:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-pcd:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-pvr:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-rmn:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-kev:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-psd:
+    mandatory: false
+    parameters: []
+    requirements: []
+  vdr-tfr-mvx:
+    mandatory: false
     parameters: []
     requirements: []
   ksi-ced-rat:
@@ -107,6 +363,10 @@ elements:
     parameters: []
     requirements: []
   ksi-cna-dfp:
+    mandatory: true
+    parameters: []
+    requirements: []
+  ksi-cna-eis:
     mandatory: true
     parameters: []
     requirements: []
@@ -167,6 +427,10 @@ elements:
     parameters: []
     requirements: []
   ksi-inr-rpi:
+    mandatory: true
+    parameters: []
+    requirements: []
+  ksi-mla-ala:
     mandatory: true
     parameters: []
     requirements: []
@@ -242,7 +506,19 @@ elements:
     mandatory: true
     parameters: []
     requirements: []
+  ksi-svc-prr:
+    mandatory: true
+    parameters: []
+    requirements: []
+  ksi-svc-rud:
+    mandatory: true
+    parameters: []
+    requirements: []
   ksi-svc-sin:
+    mandatory: true
+    parameters: []
+    requirements: []
+  ksi-svc-vcm:
     mandatory: true
     parameters: []
     requirements: []

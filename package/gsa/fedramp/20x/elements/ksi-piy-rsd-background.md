@@ -2,6 +2,18 @@ The effectiveness of building security and privacy considerations into the Softw
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-5, au-3.3, cm-3.4, ia-5.7, pl-8, pm-7, ra-9, sa-3, sa-8, sc-18, sc-4, si-10, si-11, si-16

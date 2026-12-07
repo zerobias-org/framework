@@ -2,6 +2,18 @@ The capability to recover from incidents and contingencies aligned with defined 
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 cp-10, cp-2.1, cp-2.3, cp-4, cp-4.1, cp-6, cp-6.1, cp-9.1, ir-3, ir-3.2, ir-9.3, sc-12.1

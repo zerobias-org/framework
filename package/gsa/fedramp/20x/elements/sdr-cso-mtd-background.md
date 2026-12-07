@@ -1,6 +1,6 @@
 **MUST:** Providers MUST also include the following basic metadata in their Security Decision Record:
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers for FedRAMP Certifications of any type.
 

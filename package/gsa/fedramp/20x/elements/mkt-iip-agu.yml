@@ -1,0 +1,11 @@
+id: 55fbe29a-0bed-4da8-900c-1f5e03530493
+name: Agency Use Cases
+description: 'Providers MUST demonstrate that a cloud service offering is intended for one of the following use cases:'
+elementType: frr
+externalId: MKT-IIP-AGU
+parent: frr-mkt
+aliases:
+  - MKT-IIP-AGU
+links:
+  relates_to:
+    - gsa.fedramp.20x.framework/mkt-frp-sof

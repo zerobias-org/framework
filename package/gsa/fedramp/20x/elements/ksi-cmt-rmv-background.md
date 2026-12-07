@@ -2,6 +2,18 @@ Changes to machine-based information resources are executed through the redeploy
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 cm-2, cm-3, cm-5, cm-6, cm-7, cm-8.1, si-3

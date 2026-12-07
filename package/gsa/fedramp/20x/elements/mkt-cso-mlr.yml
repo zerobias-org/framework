@@ -6,8 +6,6 @@ externalId: MKT-CSO-MLR
 parent: frr-mkt
 aliases:
   - MKT-CSO-MLR
-tags:
-  - fedramp-stakeholder.provider
 links:
   relates_to:
     - gsa.fedramp.20x.framework/cds-cso-pub
