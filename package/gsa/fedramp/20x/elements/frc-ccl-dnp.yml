@@ -1,0 +1,8 @@
+id: 4e7ca4c8-a933-4fd2-a133-ce35f0648fa6
+name: Downgrade Notification Period
+description: Providers SHOULD notify all necessary parties at least 120 days in advance of an intended downgrade or cancellation of FedRAMP Certification.
+elementType: frr
+externalId: FRC-CCL-DNP
+parent: frr-frc
+aliases:
+  - FRC-CCL-DNP

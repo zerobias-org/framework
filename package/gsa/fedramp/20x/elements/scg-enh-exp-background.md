@@ -6,8 +6,7 @@
 
 ### Artifacts
 
-- Explanation of how to access this information
-- or explanation why this functionality is not available
+- Explanation of how to access this information or explanation why this functionality is not available
 
 ## Defined terms
 

@@ -4,23 +4,19 @@ FedRAMP states this requirement separately for each class; see the class section
 
 **Audience:** Applying for FedRAMP Certification. These rules apply to cloud service providers who have met all other relevant rules and are ready to apply for any FedRAMP Certification.
 
+**Timeframe:** 3 months
+
 ## Class A
 
-**MAY:** Providers seeking Class A Certification MAY supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
 
-**Timeframe:** 3 months
 
 ## Class B
 
-**MUST:** Providers seeking Class B Certification MUST supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
-
-**Timeframe:** 3 months
+**MUST:** Providers MUST supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
 
 ## Class C
 
-**MUST:** Providers seeking Class C Certification MUST supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
-
-**Timeframe:** 3 months
+**MUST:** Providers MUST supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
 
 ## Defined terms
 

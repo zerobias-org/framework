@@ -1,0 +1,8 @@
+id: 44c82cfe-6fa1-454a-8b89-7b72f4e93d43
+name: No Required Agreements for FedRAMP
+description: Trust centers MUST NOT require FedRAMP to accept an agreement on behalf of the General Services Administration to access FedRAMP Certification Data; this includes non-disclosure agreements,...
+elementType: frr
+externalId: CDS-TRC-NDA
+parent: frr-cds
+aliases:
+  - CDS-TRC-NDA

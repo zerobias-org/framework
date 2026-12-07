@@ -1,6 +1,6 @@
 FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** 20x-Specific Provider Responsibilities. These rules apply to providers for FedRAMP 20x Certifications.
 
@@ -17,9 +17,13 @@ FedRAMP states this requirement separately for each class; see the class section
 }
 ```
 
+## Class A
+
+**MAY:** Providers MAY also include historical metrics in their Security Decision Record.
+
 ## Class B
 
-**SHOULD:** Providers with 20x Class B Certifications SHOULD also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
+**SHOULD:** Providers SHOULD also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
 
 ### Following information
 
@@ -28,7 +32,7 @@ FedRAMP states this requirement separately for each class; see the class section
 
 ## Class C
 
-**MUST:** Providers with 20x Class C Certifications MUST also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
+**MUST:** Providers MUST also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
 
 ### Following information
 

@@ -2,6 +2,18 @@ The effectiveness of documented change management procedures is persistently rev
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 cm-3, cm-3.2, cm-3.4, cm-5, cm-7.1, cm-9

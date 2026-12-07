@@ -1,6 +1,6 @@
 **SHOULD:** Providers SHOULD mitigate or remediate remaining vulnerabilities during routine operations as determined necessary by the provider.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** Timeframes. These rules apply to timeframes for vulnerability detection and response.
 

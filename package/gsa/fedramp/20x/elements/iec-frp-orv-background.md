@@ -1,6 +1,6 @@
 **MUST:** FedRAMP MUST periodically review FedRAMP Incident Evaluation and Communication implementation with providers based on lack of reporting or other information.
 
-**Applies to:** Class B, Class C (FedRAMP)
+**Applies to:** Class A, Class B, Class C (FedRAMP)
 
 **Audience:** FedRAMP Responsibilities. These rules apply to FedRAMP.
 

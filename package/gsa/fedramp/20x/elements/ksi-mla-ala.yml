@@ -1,6 +1,6 @@
 id: ce8b4d74-7a33-44c9-94e3-0c13a5490951
 name: Authorizing Log Access
-description: 'Authorizing Log Access: the requirement varies by certification class, see the background.'
+description: A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
 elementType: ksi
 externalId: KSI-MLA-ALA
 parent: ksi-mla

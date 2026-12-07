@@ -1,4 +1,4 @@
-Machine-based information resources are persistently reviewed to ensure they are appropriately configured to limit inbound and outbound network traffic.
+**MUST:** Machine-based information resources are persistently reviewed to ensure they are appropriately configured to limit inbound and outbound network traffic.
 
 **Applies to:** Class A, Class B, Class C
 

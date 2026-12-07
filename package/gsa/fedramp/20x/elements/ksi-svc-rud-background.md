@@ -1,14 +1,18 @@
-FedRAMP states this requirement separately for each class; see the class sections below.
+Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; this typically applies when a customer spills information or when a customer seeks to remove information from a service due to a change in usage.
 
-**Applies to:** Class B, Class C
+**Applies to:** Class A, Class B, Class C
+
+## Class A
+
+**MAY:** undefined
 
 ## Class B
 
-**Optional:** Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; this typically applies when a customer spills information or when a customer seeks to remove information from a service due to a change in usage.
+**MAY:** undefined
 
 ## Class C
 
-Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; this typically applies when a customer spills information or when a customer seeks to remove information from a service due to a change in usage.
+**MUST:** undefined
 
 ## SP 800-53 Rev 5 controls
 

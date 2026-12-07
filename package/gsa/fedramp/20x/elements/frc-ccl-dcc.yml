@@ -1,0 +1,11 @@
+id: 77d0bdfb-d425-4426-a060-be61f28866ad
+name: Downgrading Certification Class
+description: Providers MUST apply for a new FedRAMP Certification to downgrade their Certification Class.
+elementType: frr
+externalId: FRC-CCL-DCC
+parent: frr-frc
+aliases:
+  - FRC-CCL-DCC
+links:
+  relates_to:
+    - gsa.fedramp.20x.framework/frc-ccl-dnp

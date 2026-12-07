@@ -1,4 +1,4 @@
-Modifications to the cloud service offering are logged and monitored.
+**MUST:** Modifications to the cloud service offering are logged and monitored.
 
 **Applies to:** Class A, Class B, Class C
 

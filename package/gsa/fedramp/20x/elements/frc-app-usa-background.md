@@ -1,8 +1,12 @@
 **MAY:** Providers MAY freshen a stale initial independent verification and validation assessment by having a FedRAMP Recognized independent assessment service review any changes between the original assessment and the current status of the cloud service offering in place of a full re-assessment, UNLESS the stale assessment is more than 9 months old.
 
-**Applies to:** Class A, Class B, Class C (Providers)
+**Applies to:** Class A (Providers)
 
 **Audience:** Applying for FedRAMP Certification. These rules apply to cloud service providers who have met all other relevant rules and are ready to apply for any FedRAMP Certification.
+
+## Class A
+
+
 
 ## Defined terms
 

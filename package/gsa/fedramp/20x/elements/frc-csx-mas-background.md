@@ -1,8 +1,12 @@
 **SHOULD:** Providers SHOULD apply ALL Key Security Indicators to ALL aspects of their cloud service offering that are within the FedRAMP Minimum Assessment Scope.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A (Providers)
 
 **Audience:** 20x-Specific Provider Responsibilities. These rules apply to providers for FedRAMP 20x Certifications.
+
+## Class A
+
+
 
 ## Defined terms
 

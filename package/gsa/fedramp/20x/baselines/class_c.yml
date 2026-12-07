@@ -74,14 +74,6 @@ elements:
     mandatory: false
     parameters: []
     requirements: []
-  ccm-ocr-avl:
-    mandatory: true
-    parameters: []
-    requirements: []
-  ccm-ocr-nrd:
-    mandatory: true
-    parameters: []
-    requirements: []
   ccm-ocr-fbm:
     mandatory: true
     parameters: []
@@ -90,15 +82,7 @@ elements:
     mandatory: true
     parameters: []
     requirements: []
-  ccm-ocr-lsi:
-    mandatory: true
-    parameters: []
-    requirements: []
   ccm-ocr-sor:
-    mandatory: false
-    parameters: []
-    requirements: []
-  ccm-ocr-rps:
     mandatory: false
     parameters: []
     requirements: []
@@ -143,7 +127,7 @@ elements:
     parameters: []
     requirements: []
   cds-cso-pub:
-    mandatory: true
+    mandatory: false
     parameters: []
     requirements: []
   cds-cso-svc:
@@ -206,6 +190,10 @@ elements:
     mandatory: true
     parameters: []
     requirements: []
+  cds-trc-nda:
+    mandatory: true
+    parameters: []
+    requirements: []
   cds-trc-hmr:
     mandatory: false
     parameters: []
@@ -214,8 +202,8 @@ elements:
     mandatory: false
     parameters: []
     requirements: []
-  cds-utc-aad:
-    mandatory: true
+  cds-trc-naa:
+    mandatory: false
     parameters: []
     requirements: []
   cds-utc-aga:
@@ -234,16 +222,8 @@ elements:
     mandatory: false
     parameters: []
     requirements: []
-  cpo-cso-ovr:
-    mandatory: true
-    parameters: []
-    requirements: []
-  cpo-cso-mtd:
-    mandatory: true
-    parameters: []
-    requirements: []
   cpo-cso-osa:
-    mandatory: true
+    mandatory: false
     parameters: []
     requirements: []
   cpo-csx-cpm:
@@ -290,8 +270,8 @@ elements:
     mandatory: true
     parameters: []
     requirements: []
-  frc-app-usa:
-    mandatory: false
+  frc-ccl-ucc:
+    mandatory: true
     parameters: []
     requirements: []
   frc-csx-vvk:
@@ -299,10 +279,6 @@ elements:
     parameters: []
     requirements: []
   frc-csx-vvr:
-    mandatory: false
-    parameters: []
-    requirements: []
-  frc-csx-mas:
     mandatory: false
     parameters: []
     requirements: []
@@ -327,19 +303,15 @@ elements:
     parameters: []
     requirements: []
   iec-cso-fir:
-    mandatory: true
+    mandatory: false
     parameters: []
     requirements: []
   iec-cso-efi:
     mandatory: false
     parameters: []
     requirements: []
-  iec-cso-air:
-    mandatory: false
-    parameters: []
-    requirements: []
   ivv-cso-fia:
-    mandatory: true
+    mandatory: false
     parameters: []
     requirements: []
   ivv-cso-sei:
@@ -399,11 +371,7 @@ elements:
     parameters: []
     requirements: []
   ivv-csx-aia:
-    mandatory: true
-    parameters: []
-    requirements: []
-  mas-cso-iir:
-    mandatory: true
+    mandatory: false
     parameters: []
     requirements: []
   mas-cso-flo:
@@ -431,6 +399,18 @@ elements:
     parameters: []
     requirements: []
   mkt-cso-pml:
+    mandatory: true
+    parameters: []
+    requirements: []
+  mkt-iip-agu:
+    mandatory: true
+    parameters: []
+    requirements: []
+  mkt-iip-dcp:
+    mandatory: true
+    parameters: []
+    requirements: []
+  mkt-iip-dla:
     mandatory: true
     parameters: []
     requirements: []
@@ -539,7 +519,7 @@ elements:
     parameters: []
     requirements: []
   sdr-cso-frr:
-    mandatory: true
+    mandatory: false
     parameters: []
     requirements: []
   sdr-cso-mtd:
@@ -564,18 +544,6 @@ elements:
     requirements: []
   vdr-cso-fav:
     mandatory: true
-    parameters: []
-    requirements: []
-  vdr-cso-dfr:
-    mandatory: false
-    parameters: []
-    requirements: []
-  vdr-cso-adt:
-    mandatory: false
-    parameters: []
-    requirements: []
-  vdr-cso-dac:
-    mandatory: false
     parameters: []
     requirements: []
   vdr-cso-msp:

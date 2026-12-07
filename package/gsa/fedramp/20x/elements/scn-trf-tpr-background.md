@@ -24,7 +24,7 @@
 
 ### Artifacts
 
-- Third Party assesment report OR explanation why a third party assessor was not engaged
+- Third Party assessment report OR explanation why a third party assessor was not engaged
 
 ## Defined terms
 

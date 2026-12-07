@@ -1,12 +1,8 @@
-**MUST:** Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to providers for FedRAMP Certifications of any type.
-
-### Notes
-
-- Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC).
 
 ### Schema
 
@@ -16,6 +12,30 @@
   "url": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json"
 }
 ```
+
+## Class A
+
+**MAY:** Providers MAY use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+
+### Notes
+
+- If a provider already uses a basic trust center service that isn't FedRAMP-compatible, it may continue to do so but should be aware of the limitations and plan to transition to a more advanced trust center that will support federal assurance requirements in the long run. Some sort of trust center is still necessary, please don't expect to just email security materials back and forth!
+
+## Class B
+
+**MUST:** Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+
+### Notes
+
+- Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC).
+
+## Class C
+
+**MUST:** Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+
+### Notes
+
+- Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC).
 
 ## Defined terms
 

@@ -1,14 +1,18 @@
-FedRAMP states this requirement separately for each class; see the class sections below.
+A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
 
-**Applies to:** Class B, Class C
+**Applies to:** Class A, Class B, Class C
+
+## Class A
+
+**MAY:** undefined
 
 ## Class B
 
-**Optional:** A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
+**MAY:** undefined
 
 ## Class C
 
-A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
+**MUST:** undefined
 
 ## SP 800-53 Rev 5 controls
 

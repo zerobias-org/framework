@@ -1,14 +1,18 @@
-FedRAMP states this requirement separately for each class; see the class sections below.
+Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational state.
 
-**Applies to:** Class B, Class C
+**Applies to:** Class A, Class B, Class C
+
+## Class A
+
+**MAY:** undefined
 
 ## Class B
 
-**Optional:** Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational state.
+**MAY:** undefined
 
 ## Class C
 
-Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational state.
+**MUST:** undefined
 
 ## SP 800-53 Rev 5 controls
 

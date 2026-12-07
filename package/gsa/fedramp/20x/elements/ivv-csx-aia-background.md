@@ -6,13 +6,13 @@ FedRAMP states this requirement separately for each class; see the class section
 
 ## Class B
 
-**MUST:** Providers with 20x Class B Certifications MUST include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
+Providers MUST include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
 
 **Timeframe:** 1 years
 
 ## Class C
 
-**MUST:** Providers with 20x Class C Certifications MUST include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
+Providers MUST include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
 
 **Timeframe:** 1 years
 

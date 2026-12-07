@@ -2,6 +2,18 @@ Management, protection, and regular rotation of digital keys, certificates, and 
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-17.2, ia-5.2, ia-5.6, sc-12, sc-12.1, sc-17

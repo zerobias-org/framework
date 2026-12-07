@@ -1,8 +1,8 @@
-**MUST:** Providers seeking a FedRAMP Class A Certification MUST have completed a certification or equivalent process, including an independent assessment if applicable, from one of the following alternative security frameworks within the past 12 months:
+**MUST:** Providers MUST have completed a certification or equivalent process, including an independent assessment if applicable, from one of the following alternative security frameworks within the past 12 months:
 
 **Applies to:** Class A (Providers)
 
-**Audience:** FedRAMP Class A Certification Rules. These are specific rules that apply to providers seeking FedRAMP Class A Certifications.
+**Audience:** 20x Class A-Specific Provider Responsibilities. These are specific rules that apply to providers seeking FedRAMP Class A Certifications.
 
 ### Following information
 

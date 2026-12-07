@@ -2,6 +2,18 @@ Use cryptographic methods to validate the integrity of machine-based information
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-17.4, ac-18, ac-19, au-9.3, cm-14, cm-2.2, cm-8.3, sc-13, sc-23, si-7, si-7.1, si-7.15, sr-10, sr-11

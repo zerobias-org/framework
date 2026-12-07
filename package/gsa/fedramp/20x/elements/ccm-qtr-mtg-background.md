@@ -4,11 +4,11 @@ FedRAMP states this requirement separately for each class; see the class section
 
 **Audience:** Quarterly Reviews. These rules for Quarterly Reviews apply to providers with any type of FedRAMP Certification.
 
+**Timeframe:** 3 months
+
 ## Class B
 
-**SHOULD:** Providers with Class B Certifications SHOULD host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
-
-**Timeframe:** 3 months
+**SHOULD:** Providers SHOULD host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
 
 ### Artifacts
 
@@ -16,9 +16,7 @@ FedRAMP states this requirement separately for each class; see the class section
 
 ## Class C
 
-**MUST:** Providers with Class C Certifications MUST host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
-
-**Timeframe:** 3 months
+**MUST:** Providers MUST host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
 
 ### Artifacts
 

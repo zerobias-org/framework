@@ -2,6 +2,18 @@ Appropriately secure authentication methods are used and persistently reviewed f
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-2, ac-2.2, ac-2.9, ac-4, ac-6.5, au-10, ia-2.5, ia-3, ia-5.2, ra-5.5

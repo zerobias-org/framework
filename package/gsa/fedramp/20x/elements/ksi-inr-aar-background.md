@@ -2,6 +2,18 @@ Incident after action reports are generated and lessons learned are persistently
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ir-3, ir-4, ir-4.1, ir-5.1, ir-8, ir-9.3

@@ -2,6 +2,18 @@ Third party software information resources are automatically monitored for upstr
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-19, ac-20, ca-2.3, ca-3, ir-6.3, ps-7, ra-3, ra-5, sa-9, si-5, sr-3, sr-5, sr-6, sr-8

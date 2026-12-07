@@ -1,4 +1,4 @@
-Information is encrypted or otherwise secured from unwanted access or modification.
+**MUST:** Information is encrypted or otherwise secured from unwanted access or modification.
 
 **Applies to:** Class A, Class B, Class C
 

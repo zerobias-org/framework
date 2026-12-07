@@ -4,6 +4,8 @@ FedRAMP states this requirement separately for each class; see the class section
 
 **Audience:** General Provider Responsibilities. These rules apply to cloud service providers obtaining and maintaining any FedRAMP Certification.
 
+**Timeframe:** 1 years
+
 ### Notes
 
 - The first such completed assessment is typically called an "initial assessment" while following assessments are called "annual assessments."
@@ -13,15 +15,11 @@ FedRAMP states this requirement separately for each class; see the class section
 
 ## Class B
 
-**MUST:** Providers with Class B Certifications MUST persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
-
-**Timeframe:** 1 years
+Providers MUST persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
 
 ## Class C
 
-**MUST:** Providers with Class C Certifications MUST persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
-
-**Timeframe:** 1 years
+Providers MUST persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
 
 ## SP 800-53 Rev 5 controls
 

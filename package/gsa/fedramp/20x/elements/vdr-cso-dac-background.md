@@ -1,8 +1,12 @@
 **SHOULD:** Providers SHOULD automatically perform vulnerability detection on representative samples of new or significantly changed information resources.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to all providers with FedRAMP Certifications of any type.
+
+## Class A
+
+
 
 ## SP 800-53 Rev 5 controls
 

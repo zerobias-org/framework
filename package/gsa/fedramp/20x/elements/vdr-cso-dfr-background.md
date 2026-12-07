@@ -1,8 +1,12 @@
 **SHOULD:** Providers SHOULD make design and architecture decisions for their cloud service offering that mitigate the risk of vulnerabilities by default AND decrease the risk and complexity of vulnerability detection and response.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A (Providers)
 
 **Audience:** General Provider Responsibilities. These rules apply to all providers with FedRAMP Certifications of any type.
+
+## Class A
+
+
 
 ## Defined terms
 

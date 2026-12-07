@@ -2,6 +2,18 @@ Machine-based information resources are persistently reviewed to ensure they hav
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MUST:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-17.3, ac-18.1, ac-18.3, ac-20.1, ca-9, sc-10, sc-7.18, sc-7.3, sc-7.4, sc-7.5, sc-7.8, sc-8, si-10, si-11, si-16

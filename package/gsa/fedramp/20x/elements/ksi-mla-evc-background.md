@@ -2,6 +2,18 @@ The configuration of machine-based information resources, especially infrastruct
 
 **Applies to:** Class A, Class B, Class C
 
+## Class A
+
+**MAY:** undefined
+
+## Class B
+
+**MAY:** undefined
+
+## Class C
+
+**MUST:** undefined
+
 ## SP 800-53 Rev 5 controls
 
 ac-19, ca-7, cm-2, cm-6, cm-6.1, ra-3, si-7.7

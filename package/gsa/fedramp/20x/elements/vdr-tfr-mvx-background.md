@@ -1,18 +1,24 @@
 FedRAMP states this requirement separately for each class; see the class sections below.
 
-**Applies to:** Class B, Class C (Providers)
+**Applies to:** Class A, Class B, Class C (Providers)
 
 **Audience:** Timeframes. These rules apply to timeframes for vulnerability detection and response.
 
+## Class A
+
+**SHOULD:** Providers SHOULD verify and validate the status of machine-based information resources at least once every month.
+
+**Timeframe:** 1 months
+
 ## Class B
 
-**MUST:** Providers of FedRAMP 20x Class B offerings MUST verify and validate the status of machine-based information resources at least once every 7 days.
+**MUST:** Providers MUST verify and validate the status of machine-based information resources at least once every 7 days.
 
 **Timeframe:** 7 days
 
 ## Class C
 
-**MUST:** Providers of FedRAMP 20x Class C offerings MUST verify and validate the status of machine-based information resources at least once every 3 days.
+**MUST:** Providers MUST verify and validate the status of machine-based information resources at least once every 3 days.
 
 **Timeframe:** 3 days
 
